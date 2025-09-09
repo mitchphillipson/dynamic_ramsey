@@ -41,12 +41,6 @@ df_A = forward_simulation(M_A, data)
 
 value.(M_A[:A_coeff])
 
-df_A
-
-
-
-
-
 
 
 
